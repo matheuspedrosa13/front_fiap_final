@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 156 70% 25%; 
+  --card: 0 0% 98%;
+  --card-foreground: 156 70% 25%;
+  --primary: 156 80% 30%; 
+  --primary-foreground: 0 0% 100%;
+  --secondary: 156 35% 90%;
+  --secondary-foreground: 156 70% 25%;
+  --border: 156 25% 80%;
+  --muted-foreground: 156 30% 35%;
+  --destructive: 15 90% 45%;
+}
+
+html, body {
+  height: 100%;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+* {
+  box-sizing: border-box;
+}
